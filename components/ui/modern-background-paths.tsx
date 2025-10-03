@@ -7,7 +7,11 @@ import { useState, useEffect } from "react"
 // Geometric Grid Paths
 function GeometricPaths() {
   const gridSize = 40
-  const paths = []
+  const paths: Array<{
+    id: string;
+    d: string;
+    delay: number;
+  }> = []
   
   for (let x = 0; x < 20; x++) {
     for (let y = 0; y < 12; y++) {
@@ -99,7 +103,11 @@ function NeuralPaths() {
     id: `node-${i}`
   }))
 
-  const connections = []
+  const connections: Array<{
+    id: string;
+    d: string;
+    delay: number;
+  }> = []
   nodes.forEach((node, i) => {
     const nearbyNodes = nodes.filter((other, j) => {
       if (i === j) return false

@@ -6,7 +6,11 @@ import { useState, useEffect } from "react"
 // Geometric Grid Paths
 function GeometricPaths() {
   const gridSize = 40
-  const paths = []
+  const paths: Array<{
+    id: string;
+    d: string;
+    delay: number;
+  }> = []
   
   for (let x = 0; x < 20; x++) {
     for (let y = 0; y < 12; y++) {
