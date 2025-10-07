@@ -46,6 +46,7 @@ export function MainNav() {
         { name: "Cybersecurity Services", href: "/services/cybersecurity" },
         { name: "Strategic Business Services", href: "/services/strategic" },
         { name: "Custom Development & Innovation", href: "/services/custom-development" },
+        { name: "Recruitment & Staffing Solutions", href: "/services/recruitment" },
       ]
     },
     {

@@ -265,14 +265,13 @@ input[type="search"]::-webkit-search-cancel-button {
 /* Marquee Animation */
 @keyframes marquee {
   0% {
-    transform: translateX(100vw);
+    transform: translateX(0);
   }
   100% {
-    transform: translateX(-100%);
+    transform: translateX(-50%);
   }
 }
 
 .animate-marquee {
-  animation: marquee 30s linear infinite;
-  width: 200vw;
+  animation: marquee var(--duration, 30s) linear infinite;
 }

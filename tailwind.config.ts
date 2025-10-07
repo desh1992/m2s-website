@@ -280,17 +280,20 @@ const config: Config = {
         },
         "background-gradient": {
           "0%, 100%": {
-            transform: "translate(0, 0) scale(1)",
+            transform: "translate(0, 0)",
             animationDelay: "var(--background-gradient-delay, 0s)",
           },
-          "25%": {
-            transform: "translate(40px, -30px) scale(1.15)",
+          "20%": {
+            transform: "translate(calc(100% * var(--tx-1, 1)), calc(100% * var(--ty-1, 1)))",
           },
-          "50%": {
-            transform: "translate(-25px, 35px) scale(0.85)",
+          "40%": {
+            transform: "translate(calc(100% * var(--tx-2, -1)), calc(100% * var(--ty-2, 1)))",
           },
-          "75%": {
-            transform: "translate(30px, 20px) scale(1.2)",
+          "60%": {
+            transform: "translate(calc(100% * var(--tx-3, 1)), calc(100% * var(--ty-3, -1)))",
+          },
+          "80%": {
+            transform: "translate(calc(100% * var(--tx-4, -1)), calc(100% * var(--ty-4, -1)))",
           },
         },
         "float": {

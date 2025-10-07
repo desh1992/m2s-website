@@ -216,7 +216,7 @@ export function HeroSection() {
                 transition={{ delay: 0.8, duration: 0.8 }}
                 className="text-lg md:text-xl lg:text-2xl text-neutral-600 dark:text-neutral-400 max-w-5xl mx-auto leading-relaxed"
               >
-                Innovative IT Solutions for Healthcare & Government. Transform your organization with AI-powered healthcare solutions, advanced cybersecurity, and strategic business intelligence.
+                Innovative IT Solutions for Healthcare, Government, and Recruitment. Transform your organization with AI-powered healthcare solutions, advanced cybersecurity, strategic business intelligence, and next-generation recruitment technology.
               </motion.p>
             </div>
           </div>

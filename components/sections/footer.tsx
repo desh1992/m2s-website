@@ -27,7 +27,8 @@ const footerLinks = {
     { name: "ML & AI Services", href: "/services/ai-ml" },
     { name: "Cybersecurity Services", href: "/services/cybersecurity" },
     { name: "Strategic Business Services", href: "/services/strategic" },
-    { name: "Custom Development", href: "/services/custom-development" }
+    { name: "Custom Development", href: "/services/custom-development" },
+    { name: "Recruitment & Staffing", href: "/services/recruitment" }
   ],
   "Company": [
     { name: "About Us", href: "/about" },
@@ -87,7 +88,7 @@ export function Footer() {
               <span className="text-xl font-bold text-text-primary">M2S Tech Solutions</span>
             </div>
             <p className="text-text-secondary mb-6 leading-relaxed">
-              Innovative IT solutions for healthcare and government organizations. From AI-powered analytics to cybersecurity, we deliver cutting-edge technology services.
+              Innovative IT solutions for healthcare, government, and recruitment organizations. From AI-powered analytics to cybersecurity and talent acquisition, we deliver cutting-edge technology services.
             </p>
             
             {/* Contact Info */}
