@@ -1,15 +1,4 @@
 {
-  "/_not-found": "app/_not-found.js",
-  "/about/page": "app/about/page.js",
   "/page": "app/page.js",
-  "/services/ai-ml/page": "app/services/ai-ml/page.js",
-  "/services/career-coaching/page": "app/services/career-coaching/page.js",
-  "/services/career-consultation/page": "app/services/career-consultation/page.js",
-  "/services/custom-development/page": "app/services/custom-development/page.js",
-  "/services/cybersecurity/page": "app/services/cybersecurity/page.js",
-  "/services/government/page": "app/services/government/page.js",
-  "/services/recruitment/page": "app/services/recruitment/page.js",
-  "/services/resume-review/page": "app/services/resume-review/page.js",
-  "/services/strategic/page": "app/services/strategic/page.js",
-  "/services/healthcare/page": "app/services/healthcare/page.js"
+  "/about/page": "app/about/page.js"
 }

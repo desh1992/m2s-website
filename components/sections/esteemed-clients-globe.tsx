@@ -26,8 +26,15 @@ const usClients = [
 
 export function EsteemedClientsGlobe() {
   return (
-    <section className="py-20 bg-gray-50 dark:bg-neutral-900">
-      <div className="container mx-auto px-4 md:px-6">
+    <section className="relative py-20 bg-gray-50 dark:bg-neutral-900 overflow-hidden">
+      {/* Globe Background - Full Height */}
+      <div className="absolute inset-0 flex items-center justify-center opacity-20 dark:opacity-10">
+        <div className="relative w-[1400px] h-[1400px] min-h-full">
+          <Globe className="w-full h-full" />
+        </div>
+      </div>
+      
+      <div className="container mx-auto px-4 md:px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -67,7 +74,7 @@ export function EsteemedClientsGlobe() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
                     viewport={{ once: true }}
-                    className="bg-white dark:bg-neutral-800 px-4 py-3 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700"
+                    className="bg-white/95 dark:bg-neutral-800/95 backdrop-blur-sm px-4 py-3 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700"
                   >
                     <p className="text-gray-800 dark:text-gray-200 font-medium">
                       {client}
@@ -86,12 +93,8 @@ export function EsteemedClientsGlobe() {
             viewport={{ once: true }}
             className="lg:col-span-1 flex justify-center"
           >
-            <div className="relative flex size-full max-w-lg items-center justify-center overflow-hidden rounded-lg border bg-background px-40 pb-40 pt-8 md:pb-60 md:shadow-xl">
-              <span className="pointer-events-none whitespace-pre-wrap bg-gradient-to-b from-black to-gray-300/80 bg-clip-text text-center text-8xl font-semibold leading-none text-transparent dark:from-white dark:to-slate-900/10">
-                Global
-              </span>
-              <Globe className="top-28" />
-              <div className="pointer-events-none absolute inset-0 h-full bg-[radial-gradient(circle_at_50%_200%,rgba(0,0,0,0.2),rgba(255,255,255,0))]" />
+            <div className="relative flex size-full max-w-lg items-end justify-center h-[550px]">
+              <Globe />
             </div>
           </motion.div>
 
@@ -118,7 +121,7 @@ export function EsteemedClientsGlobe() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
                     viewport={{ once: true }}
-                    className="bg-white dark:bg-neutral-800 px-4 py-3 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700"
+                    className="bg-white/95 dark:bg-neutral-800/95 backdrop-blur-sm px-4 py-3 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700"
                   >
                     <p className="text-gray-800 dark:text-gray-200 font-medium">
                       {client}
