@@ -33,11 +33,6 @@ const footerLinks = {
   "Company": [
     { name: "About Us", href: "/about" },
     { name: "Contact", href: "/contact" }
-  ],
-  "Resources": [
-    { name: "Industry Reports", href: "/resources/reports" },
-    { name: "White Papers", href: "/resources/whitepapers" },
-    { name: "FAQ", href: "/faq" }
   ]
 };
 
@@ -149,21 +144,10 @@ export function Footer() {
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="flex flex-col md:flex-row justify-between items-center gap-4"
+            className="flex justify-center items-center"
           >
             <div className="text-text-secondary text-sm">
               © 2024 M2S Tech Solutions. All rights reserved.
-            </div>
-            <div className="flex items-center gap-6 text-sm">
-              <a href="/privacy" className="text-text-secondary hover:text-text-primary transition-colors">
-                Privacy Policy
-              </a>
-              <a href="/terms" className="text-text-secondary hover:text-text-primary transition-colors">
-                Terms of Service
-              </a>
-              <a href="/cookies" className="text-text-secondary hover:text-text-primary transition-colors">
-                Cookie Policy
-              </a>
             </div>
           </motion.div>
         </div>
