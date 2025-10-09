@@ -4,47 +4,10 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { GradientButton } from "@/components/ui/gradient-button";
 import { 
-  Mail, 
-  Phone, 
-  MapPin, 
-  Clock, 
   Send,
   CheckCircle,
-  Building2,
-  Users,
   MessageSquare
 } from "lucide-react";
-
-const contactInfo = [
-  {
-    icon: Mail,
-    title: "Email Us",
-    description: "Get in touch via email",
-    value: "contact@m2stechs.com",
-    href: "mailto:contact@m2stechs.com"
-  },
-  {
-    icon: Phone,
-    title: "Call Us",
-    description: "Speak with our team",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567"
-  },
-  {
-    icon: MapPin,
-    title: "Visit Us",
-    description: "Our office location",
-    value: "123 Tech Street, Innovation City, IC 12345",
-    href: "#"
-  },
-  {
-    icon: Clock,
-    title: "Business Hours",
-    description: "When we're available",
-    value: "Mon - Fri: 9:00 AM - 6:00 PM",
-    href: "#"
-  }
-];
 
 
 export function ContactSection() {
@@ -118,58 +81,13 @@ export function ContactSection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {/* Contact Info */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-            className="space-y-8"
-          >
-            <div>
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-                Contact Information
-              </h3>
-              <div className="space-y-6">
-                {contactInfo.map((info, index) => (
-                  <motion.a
-                    key={info.title}
-                    href={info.href}
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: index * 0.1 }}
-                    viewport={{ once: true }}
-                    className="flex items-start gap-4 p-4 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-300 group"
-                  >
-                    <div className="w-12 h-12 bg-brand-50 dark:bg-brand-900/30 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                      <info.icon className="w-6 h-6 text-brand-600 dark:text-brand-400" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900 dark:text-white mb-1">
-                        {info.title}
-                      </h4>
-                      <p className="text-gray-600 dark:text-gray-400 text-sm mb-1">
-                        {info.description}
-                      </p>
-                      <p className="text-gray-900 dark:text-white font-medium">
-                        {info.value}
-                      </p>
-                    </div>
-                  </motion.a>
-                ))}
-              </div>
-            </div>
-
-          </motion.div>
-
+        <div className="max-w-4xl mx-auto">
           {/* Contact Form */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="lg:col-span-2"
           >
             <div className="bg-gray-50 dark:bg-gray-900 rounded-2xl p-8 border border-gray-200 dark:border-gray-800">
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">

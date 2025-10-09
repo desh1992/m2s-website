@@ -90,26 +90,6 @@ export function Footer() {
             <p className="text-text-secondary mb-6 leading-relaxed">
               Innovative IT solutions for healthcare, government, and recruitment organizations. From AI-powered analytics to cybersecurity and talent acquisition, we deliver cutting-edge technology services.
             </p>
-            
-            {/* Contact Info */}
-            <div className="space-y-3 mb-6">
-              <div className="flex items-center gap-3 text-text-secondary">
-                <Mail className="w-4 h-4" />
-                <a href="mailto:contact@m2stechs.com" className="hover:text-text-primary transition-colors">
-                  contact@m2stechs.com
-                </a>
-              </div>
-              <div className="flex items-center gap-3 text-text-secondary">
-                <Phone className="w-4 h-4" />
-                <a href="tel:+15551234567" className="hover:text-text-primary transition-colors">
-                  +1 (555) 123-4567
-                </a>
-              </div>
-              <div className="flex items-center gap-3 text-text-secondary">
-                <MapPin className="w-4 h-4" />
-                <span>123 Tech Street, Innovation City, IC 12345</span>
-              </div>
-            </div>
 
             {/* Social Links */}
             <div className="flex items-center gap-4">
