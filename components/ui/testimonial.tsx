@@ -15,6 +15,7 @@ const leadershipTeam = [
     phone: "+1 (703) 810-3731",
     phone2: "+91-9742961680",
     src: "/neelima_m2s.jpg",
+    backgroundSrc: "/image-mesh-gradient.png",
   },
   {
     quote:
@@ -24,6 +25,7 @@ const leadershipTeam = [
     email: "Shashank.d@m2stechsol.com",
     phone: "+1 (337) 781-6769",
     src: "/image-mesh-gradient (1).png",
+    backgroundSrc: "/image-mesh-gradient (1).png",
   },
   {
     quote:
@@ -31,6 +33,7 @@ const leadershipTeam = [
     name: "Leadership Team",
     designation: "50+ Years Combined Experience",
     src: "/image-mesh-gradient (2).png",
+    backgroundSrc: "/image-mesh-gradient (2).png",
   },
 ];
 
@@ -44,6 +47,7 @@ const leadershipTeamMirrored = [
     email: "Shashank.d@m2stechsol.com",
     phone: "+1 (337) 781-6769",
     src: "/image-mesh-gradient (1).png",
+    backgroundSrc: "/image-mesh-gradient (1).png",
   },
   {
     quote:
@@ -54,6 +58,7 @@ const leadershipTeamMirrored = [
     phone: "+1 (703) 810-3731",
     phone2: "+91-9742961680",
     src: "/neelima_m2s.jpg",
+    backgroundSrc: "/image-mesh-gradient.png",
   },
   {
     quote:
@@ -61,6 +66,7 @@ const leadershipTeamMirrored = [
     name: "Leadership Team",
     designation: "50+ Years Combined Experience",
     src: "/image-mesh-gradient (3).png",
+    backgroundSrc: "/image-mesh-gradient (3).png",
   },
 ];
 
@@ -72,6 +78,7 @@ type LeadershipMember = {
   phone?: string;
   phone2?: string;
   src: string;
+  backgroundSrc: string;
 };
 
 // --- Main Animated Leadership Component ---
@@ -131,14 +138,14 @@ const AnimatedLeadership = ({
                     style={{ perspective: '1000px' }}
                   >
                     <img
-                      src={member.src}
+                      src={isActive(index) ? member.src : member.backgroundSrc}
                       alt={member.name}
                       width={500}
                       height={500}
                       draggable={false}
                       className="h-full w-full rounded-3xl object-cover shadow-2xl"
                       style={{
-                        objectPosition: member.src === "/neelima_m2s.jpg" ? "top" : "center"
+                        objectPosition: (isActive(index) && member.src === "/neelima_m2s.jpg") ? "top" : "center"
                       }}
                       onError={(e) => {
                         e.currentTarget.src = "/image-mesh-gradient.png";
@@ -302,14 +309,14 @@ const AnimatedLeadershipMirrored = ({
                     style={{ perspective: '1000px' }}
                   >
                     <img
-                      src={member.src}
+                      src={isActive(index) ? member.src : member.backgroundSrc}
                       alt={member.name}
                       width={500}
                       height={500}
                       draggable={false}
                       className="h-full w-full rounded-3xl object-cover shadow-2xl"
                       style={{
-                        objectPosition: member.src === "/neelima_m2s.jpg" ? "top" : "center"
+                        objectPosition: (isActive(index) && member.src === "/neelima_m2s.jpg") ? "top" : "center"
                       }}
                       onError={(e) => {
                         e.currentTarget.src = "/image-mesh-gradient.png";
