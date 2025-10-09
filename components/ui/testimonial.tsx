@@ -11,15 +11,18 @@ const leadershipTeam = [
       "Neelima M., an IIM alumna with over 25 years of experience, is a recognized leader in Talent Acquisition and Operational Governance. As Founder, Director, and Head of Operations, she leads the India Operations Centre, embedding operational excellence, best practices, and people-centric leadership into every client engagement. Neelima has been instrumental in shaping MBB, Big 4, and Fortune 500 leadership hiring programs, making M2S a trusted partner for executive and technical talent worldwide.",
     name: "Neelima M.",
     designation: "Founder, Director & Head of Operations",
-    email: "neelima@m2stech.com",
-    phone: "+91 98765 43210",
-    src: "/image-mesh-gradient.png",
+    email: "Neelima.m@m2stechsol.com",
+    phone: "+1 (703) 810-3731",
+    phone2: "+91-9742961680",
+    src: "/neelima_m2s.jpg",
   },
   {
     quote:
       "Shashank, Co-Founder and President, is a born entrepreneur and technology visionary with over 25 years of experience in digital innovation, technology excellence, and strategic workforce delivery. Based out of the U.S. Operations Centre in Virginia, Shashank leads global technology initiatives, recruitment innovation, and process enhancement programs, ensuring M2S remains at the forefront of data-driven and tech-enabled recruitment solutions.",
     name: "Shashank Davanagere",
     designation: "Founder, President & Head of Technology Excellence",
+    email: "Shashank.d@m2stechsol.com",
+    phone: "+1 (337) 781-6769",
     src: "/image-mesh-gradient (1).png",
   },
   {
@@ -38,6 +41,8 @@ const leadershipTeamMirrored = [
       "Shashank, Co-Founder and President, is a born entrepreneur and technology visionary with over 25 years of experience in digital innovation, technology excellence, and strategic workforce delivery. Based out of the U.S. Operations Centre in Virginia, Shashank leads global technology initiatives, recruitment innovation, and process enhancement programs, ensuring M2S remains at the forefront of data-driven and tech-enabled recruitment solutions.",
     name: "Shashank Davanagere",
     designation: "Founder, President & Head of Technology Excellence",
+    email: "Shashank.d@m2stechsol.com",
+    phone: "+1 (337) 781-6769",
     src: "/image-mesh-gradient (1).png",
   },
   {
@@ -45,7 +50,10 @@ const leadershipTeamMirrored = [
       "Neelima M., an IIM alumna with over 25 years of experience, is a recognized leader in Talent Acquisition and Operational Governance. As Founder, Director, and Head of Operations, she leads the India Operations Centre, embedding operational excellence, best practices, and people-centric leadership into every client engagement. Neelima has been instrumental in shaping MBB, Big 4, and Fortune 500 leadership hiring programs, making M2S a trusted partner for executive and technical talent worldwide.",
     name: "Neelima M.",
     designation: "Founder, Director & Head of Operations",
-    src: "/image-mesh-gradient (2).png",
+    email: "Neelima.m@m2stechsol.com",
+    phone: "+1 (703) 810-3731",
+    phone2: "+91-9742961680",
+    src: "/neelima_m2s.jpg",
   },
   {
     quote:
@@ -62,6 +70,7 @@ type LeadershipMember = {
   designation: string;
   email?: string;
   phone?: string;
+  phone2?: string;
   src: string;
 };
 
@@ -128,6 +137,9 @@ const AnimatedLeadership = ({
                       height={500}
                       draggable={false}
                       className="h-full w-full rounded-3xl object-cover shadow-2xl"
+                      style={{
+                        objectPosition: member.src === "/neelima_m2s.jpg" ? "top" : "center"
+                      }}
                       onError={(e) => {
                         e.currentTarget.src = "/image-mesh-gradient.png";
                         e.currentTarget.onerror = null;
@@ -160,16 +172,21 @@ const AnimatedLeadership = ({
                     <motion.p className="mt-8 text-lg text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
                         "{members[active].quote}"
                     </motion.p>
-                    {(members[active].email || members[active].phone) && (
-                      <div className="mt-6 flex justify-between items-center max-w-4xl gap-4">
+                    {(members[active].email || members[active].phone || members[active].phone2) && (
+                      <div className="mt-6 flex flex-wrap items-center max-w-4xl gap-3">
                         {members[active].email && (
-                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-lg text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                             {members[active].email}
                           </span>
                         )}
                         {members[active].phone && (
-                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-lg text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                             {members[active].phone}
+                          </span>
+                        )}
+                        {members[active].phone2 && (
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                            {members[active].phone2}
                           </span>
                         )}
                       </div>
@@ -240,16 +257,21 @@ const AnimatedLeadershipMirrored = ({
                     <motion.p className="mt-8 text-lg text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
                         "{members[active].quote}"
                     </motion.p>
-                    {(members[active].email || members[active].phone) && (
-                      <div className="mt-6 flex justify-between items-center max-w-4xl gap-4">
+                    {(members[active].email || members[active].phone || members[active].phone2) && (
+                      <div className="mt-6 flex flex-wrap items-center max-w-4xl gap-3">
                         {members[active].email && (
-                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-lg text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                             {members[active].email}
                           </span>
                         )}
                         {members[active].phone && (
-                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-lg text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                             {members[active].phone}
+                          </span>
+                        )}
+                        {members[active].phone2 && (
+                          <span className="inline-flex items-center px-3 py-1.5 rounded-full text-sm text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                            {members[active].phone2}
                           </span>
                         )}
                       </div>
@@ -286,6 +308,9 @@ const AnimatedLeadershipMirrored = ({
                       height={500}
                       draggable={false}
                       className="h-full w-full rounded-3xl object-cover shadow-2xl"
+                      style={{
+                        objectPosition: member.src === "/neelima_m2s.jpg" ? "top" : "center"
+                      }}
                       onError={(e) => {
                         e.currentTarget.src = "/image-mesh-gradient.png";
                         e.currentTarget.onerror = null;
