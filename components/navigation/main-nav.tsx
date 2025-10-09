@@ -19,6 +19,14 @@ export function MainNav() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
+  const scrollToContact = () => {
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+    setIsOpen(false); // Close mobile menu if open
+  };
+
   const navigation = [
     {
       name: "Home",
@@ -38,6 +46,7 @@ export function MainNav() {
         { name: "Cybersecurity Services", href: "/services/cybersecurity" },
         { name: "Strategic Business Services", href: "/services/strategic" },
         { name: "Custom Development & Innovation", href: "/services/custom-development" },
+        { name: "Recruitment & Staffing Solutions", href: "/services/recruitment" },
       ]
     },
     {
@@ -132,6 +141,7 @@ export function MainNav() {
           <div className="hidden lg:flex items-center">
             <GradientButton
               className="text-sm"
+              onClick={scrollToContact}
             >
               <Phone className="w-4 h-4 mr-2" />
               Contact Us
@@ -189,7 +199,7 @@ export function MainNav() {
                 <div className="pt-4 border-t border-border-primary">
                   <GradientButton
                     className="w-full"
-                    onClick={() => setIsOpen(false)}
+                    onClick={scrollToContact}
                   >
                     <Phone className="w-4 h-4 mr-2" />
                     Contact Us
