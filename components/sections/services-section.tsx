@@ -11,7 +11,8 @@ import {
   Code,
   ArrowRight,
   CheckCircle,
-  Activity
+  Activity,
+  Users
 } from "lucide-react";
 
 const services = [
@@ -34,6 +35,16 @@ const services = [
     href: "/services/government",
     color: "from-blue-500 to-indigo-600",
     bgColor: "bg-blue-50 dark:bg-blue-950/20"
+  },
+  {
+    icon: Users,
+    title: "Recruitment & Staffing Services",
+    description: "Comprehensive talent acquisition solutions for healthcare, government, and technology sectors with specialized expertise in executive and technical recruitment.",
+    features: ["Executive Search", "Technical Recruitment", "Healthcare Talent", "Government Staffing", "Career Coaching", "Resume Review"],
+    cta: "Find Talent",
+    href: "/services/recruitment",
+    color: "from-teal-500 to-cyan-600",
+    bgColor: "bg-teal-50 dark:bg-teal-950/20"
   },
   {
     icon: Brain,
